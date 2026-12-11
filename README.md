@@ -1,1 +1,1 @@
-# ite439-g02-SocialAct
+# SocialAct · กลุ่ม G02
